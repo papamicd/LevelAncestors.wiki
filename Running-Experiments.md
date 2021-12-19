@@ -1,3 +1,5 @@
+## Submitting a job
+
 Experiments are conducted by submitting a job to the HPC Cluster where it will run on dedicated nodes.
 
 There are many nodes available (a current list can be found on the HPC Cluster's wiki), but we choose to use the AMD nodes since they had 512GB of RAM which allowed us to run very large experiments without them being affected by page faults.
@@ -10,7 +12,9 @@ To submit this file, you would run the following command in the project director
 The submission scripts for these experiments copy over the executables and generate the tree and queries on the node, then run the experiments.
 
 The standard output for the program is saved to a file in the directory you submitted the job from.
+
 ---
+## Additional commands
 
 Additional commands can be used to get more information about the algorithm being run.
 
