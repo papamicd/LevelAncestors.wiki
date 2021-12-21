@@ -9,6 +9,9 @@ A submission script must first be created before a job can be submitted. A examp
 To submit this file, you would run the following command in the project directory.
 > sbatch submit.sh
 
+An example submission script for the dynamic algorithms can be found here:
+https://github.com/mattmabrey1/LevelAncestors/blob/dynamic-la/submit_dynamic.sh
+
 The submission scripts for these experiments copy over the executables and generate the tree and queries on the node, then run the experiments. The standard output for the program is then automatically saved to a new file in the directory you submitted the job from.
 
 More information on the cluster can be found on the cluster's wiki through the dashboard here: https://ondemand.hpc.tcnj.edu/pun/sys/dashboard 
