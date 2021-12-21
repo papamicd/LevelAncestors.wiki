@@ -38,12 +38,12 @@ To generate queries for the program use the query_generator executable as such:
 The output of the tree generation scripts can be piped into an algorithm as input or stored in a file.
 It's preferrable to store different size steps of trees in a folder so that tree generation isn't needed each time you run a level ancestor algorithm.
 This can be done with:
-> ./tree_generator <size_of_tree> <seed> | ./tree_queries <number_of_queries> <randomization_seed> > level_ancestor_input
+> ./tree_generator <size_of_tree> <randomization_seed> | ./tree_queries <number_of_queries> <randomization_seed> > level_ancestor_input
   
 A new file will be created called **level_ancestor_input**. You should give it a more descriptive name that includes the size of the tree and possibly seed used to generate it.
 
 The alternative method of piping input directly into the algorithm would be called as such:
-> ./tree_generator <size_of_tree> <seed> | ./tree_queries <number_of_queries> <randomization_seed> | ./algorithm_executable
+> ./tree_generator <size_of_tree> <randomization_seed> | ./tree_queries <number_of_queries> <randomization_seed> | ./algorithm_executable
  
 --- 
 ## Executing an algorithm
@@ -75,12 +75,12 @@ To generate a tree for the program use the tree_generator executable compiled wi
 The output of the tree generation scripts can be piped into an algorithm as input or stored in a file.
 I prefer to store different size steps of tree in a folder so that tree generator isn't needed each time I need to run an algorithm.
 This can be done with:
-> ./tree_generator <size_of_tree> <seed> > my_generated_tree
+> ./tree_generator <size_of_tree> <randomization_seed> > my_generated_tree
   
 A new file will be created called **my_generated_tree**, but you should give it a more descriptive name that includes the size of the tree and possibly seed used to generate it.
 
 The alternative method of piping input directly into the algorithm would be called as such:
-> ./tree_generator <size_of_tree> <seed> | ./algorithm_executable
+> ./tree_generator <size_of_tree> <randomization_seed> | ./algorithm_executable
   
 --- 
 ## Executing an algorithm
